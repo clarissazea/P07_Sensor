@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Tech Colors -->
+    <color name="primary">#0288D1</color>
+    <color name="primary_variant">#01579B</color>
+    <color name="secondary">#00B0FF</color>
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_green">#2E7D32</color>
+    <color name="status_green_bg">#E8F5E9</color>
+    <color name="status_red">#C62828</color>
+    <color name="status_red_bg">#FFEBEE</color>
+    <color name="status_amber">#EF6C00</color>
+    <color name="status_amber_bg">#FFF3E0</color>
+    <color name="status_blue">#1565C0</color>
+    <color name="status_blue_bg">#E3F2FD</color>
+
+    <!-- Text & UI -->
+    <color name="text_primary">#1A202C</color>
+    <color name="text_secondary">#718096</color>
+    <color name="divider">#E2E8F0</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Accelerometer Dashboard</string>
+    <string name="header_subtitle">Real-Time Motion &amp; Acceleration Monitoring</string>
+
+    <!-- App Status -->
+    <string name="status_sensor_active">Status Sensor: Accelerometer Aktif</string>
+    <string name="status_sensor_inactive">Status Sensor: Accelerometer Tidak Tersedia</string>
+    <string name="status_available">Tersedia</string>
+    <string name="status_unavailable">Tidak Tersedia</string>
+
+    <!-- Accelerometer Section -->
+    <string name="title_accelerometer">Accelerometer (Motion Sensor)</string>
+    <string name="accel_axis_x">Sumbu X: %1$.2f m/s²</string>
+    <string name="accel_axis_y">Sumbu Y: %1$.2f m/s²</string>
+    <string name="accel_axis_z">Sumbu Z: %1$.2f m/s²</string>
+    <string name="accel_total">Percepatan Total: %1$.2f m/s²</string>
+    <string name="accel_max">Puncak Maksimum: %1$.2f m/s²</string>
+    <string name="shake_count">Jumlah Guncangan: %1$d</string>
+    <string name="shake_detected_msg">GUNCANGAN TERDETEKSI!</string>
+    <string name="shake_normal_msg">Status Shake: Normal</string>
+
+    <!-- Detailed Axis Descriptions -->
+    <string name="axis_x_desc">Sumbu X: Kemiringan Kiri / Kanan</string>
+    <string name="axis_y_desc">Sumbu Y: Kemiringan Depan / Belakang</string>
+    <string name="axis_z_desc">Sumbu Z: Orientasi Atas / Bawah (Gravitasi)</string>
+
+    <!-- Dashboard Controls -->
+    <string name="btn_reset_dashboard">Reset Statistik Accelerometer</string>
+    <string name="msg_reset_success">Statistik guncangan dan puncak percepatan berhasil direset.</string>
+    <string name="msg_shake_reset">Guncangan terdeteksi! Statistik puncak direset secara otomatis.</string>
+
+    <!-- Fallback & Instructions -->
+    <string name="sensor_not_supported">Accelerometer tidak tersedia pada emulator/perangkat ini.</string>
+    <string name="emulator_note">Catatan Pengujian: Gunakan Virtual Sensors (Device Pose / Rotation) pada emulator untuk mengubah nilai percepatan.</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Palette -->
+    <color name="primary">#4FC3F7</color>
+    <color name="primary_variant">#0288D1</color>
+    <color name="secondary">#80D8FF</color>
+    <color name="background">#121824</color>
+    <color name="surface">#1E2638</color>
+
+    <!-- Status Colors Dark Mode -->
+    <color name="status_green">#81C784</color>
+    <color name="status_green_bg">#1B3A22</color>
+    <color name="status_red">#E57373</color>
+    <color name="status_red_bg">#3E1C1C</color>
+    <color name="status_amber">#FFB74D</color>
+    <color name="status_amber_bg">#3E2718</color>
+    <color name="status_blue">#64B5F6</color>
+    <color name="status_blue_bg">#1A2F4C</color>
+
+    <!-- Text & UI -->
+    <color name="text_primary">#F7FAFC</color>
+    <color name="text_secondary">#A0AEC0</color>
+    <color name="divider">#2D3748</color>
+</resources>
